@@ -57,9 +57,10 @@ Push notifications need a backend and are not enabled yet.
 
 <p align="center">
   <a href="https://github.com/ADALIGO">
-    <img src="public/assets/github-contribution-stats.svg" width="760" alt="GitHub contribution activity for ADALIGO" />
+    <img src="public/assets/github-contribution-stats.svg" width="760" alt="Daily GitHub contribution activity for ADALIGO" />
   </a>
 </p>
+The chart is generated from GitHub's contribution calendar and refreshed daily.
 
 ## 📊 Language showcase
 
