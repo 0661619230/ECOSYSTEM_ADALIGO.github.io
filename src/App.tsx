@@ -74,6 +74,7 @@ function EcoHeader({
           <a href="/">Home</a>
           <a href="/about.html">About</a>
           <a href="/timeline.html">Timeline</a>
+          <a href="https://0661619230.com/project-history">Project history</a>
         </nav>
       </div>
       <div className="header-side header-side-right">
@@ -99,6 +100,7 @@ function EcoLeftSidebar({ open, onClose }: { open: boolean; onClose: () => void 
             <a href="/" className="sidebar-link"><House size={18} /><span>Home</span><ChevronRight size={15} /></a>
             <a href="/about.html" className="sidebar-link"><Info size={18} /><span>About</span></a>
             <a href="/timeline.html" className="sidebar-link"><Clock3 size={18} /><span>Work timeline</span></a>
+            <a href="https://0661619230.com/project-history" className="sidebar-link"><Clock3 size={18} /><span>Project history</span></a>
             <a href="/#languages" className="sidebar-link"><Code2 size={18} /><span>Languages &amp; starters</span></a>
             <a href={PUBLIC_PLAYLIST.length ? '/#listen' : '/#listen-section'} className="sidebar-link"><ListMusic size={18} /><span>Music library</span></a>
             <div className="sidebar-divider" />
