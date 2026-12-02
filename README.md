@@ -1,5 +1,9 @@
 # ADALIGO — The Ghost Who Created It All
 
+<p align="center">
+  <img src="public/assets/readme-banner.png" width="100%" alt="ADALIGO — The Ghost Who Created It All: I am ADALIGO — the ghost who created it all, from zero to infinity." />
+</p>
+
 ### From zero to infinity · The nightmare no one believed
 
 <p align="center">
