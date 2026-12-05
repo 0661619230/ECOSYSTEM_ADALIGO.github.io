@@ -1,3 +1,4 @@
+import SocialFollowWidget from './components/SocialFollowWidget';
 import React, { lazy, Suspense, useEffect, useState } from 'react';
 import { ECO_STORAGE_KEYS, readEcoCookie, setEcoCookie, writeSessionPreference } from './clientStorage';
 import {
@@ -170,6 +171,7 @@ function HomePage() {
           <h1>I am <span>ADALIGO.</span><br /><span className="gradient-text">The nightmare no one believed.</span></h1>
           <p className="hero-subtitle">A world built from silence, stubborn ideas, and the courage to keep creating before anyone else believes.</p>
           <div className="hero-actions">
+            <SocialFollowWidget />
             <a className="primary-button logo-button" href="/about.html"><ThemeModeIcon /> Enter the story <ArrowUpRight size={16} /></a>
             <GitHubFollowButton />
             <a className="secondary-button" href="/timeline.html">Explore the timeline <Clock3 size={16} /></a>
